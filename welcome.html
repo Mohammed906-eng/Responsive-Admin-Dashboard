@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>لوحة التحكم الاحترافية - Tailwind CSS</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["Cairo", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-slate-100 text-slate-800 font-sans antialiased h-screen overflow-hidden flex">
+    
+    <aside id="sidebar"
+      class="w-64 h-full bg-slate-900 text-slate-400 flex flex-col justify-between fixed lg:static right-0 top-0 z-50 transform translate-x-full lg:translate-x-0 transition-transform duration-300 ease-in-out flex-shrink-0"
+    >
+      <div>
+        
+        <div class="h-20 flex items-center px-6 border-b border-slate-800 justify-between">
+          <div class="flex items-center gap-3">
+            <div class="w-8 h-8 bg-blue-500 rounded-lg flex items-center justify-center text-white font-bold">
+              لو
+            </div>
+            <span class="text-white font-bold text-lg">لوحة التحكم</span>
+          </div>
+          <button id="close-sidebar-btn" class="lg:hidden p-1 text-slate-400 hover:text-white rounded-lg focus:outline-none">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+          </button>
+        </div>
+        <nav class="p-4 space-y-2">
+          <a href="#" class="flex items-center gap-3 px-4 py-3 bg-blue-600 text-white rounded-xl font-medium transition-all">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v4a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v4a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v4a2 2 0 01-2 2H6a2 2 0 01-2-2v-4zM14 16a2 2 0 012-2h2a2 2 0 012 2v4a2 2 0 01-2 2h-2a2 2 0 01-2-2v-4z"></path>
+            </svg>
+            <span>الرئيسية</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-4 py-3 hover:bg-slate-800 hover:text-slate-200 rounded-xl transition-all">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path>
+            </svg>
+            <span>المنتجات</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-4 py-3 hover:bg-slate-800 hover:text-slate-200 rounded-xl transition-all">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+            </svg>
+            <span>المستخدمين</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-4 py-3 hover:bg-slate-800 hover:text-slate-200 rounded-xl transition-all">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path>
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+            </svg>
+            <span>الإعدادات</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-4 border-t border-slate-800 flex items-center gap-3">
+        <img class="w-10 h-10 rounded-full object-cover" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=80" alt="المدير" />
+        <div>
+          <h4 class="text-sm font-semibold text-white">سارة أحمد</h4>
+          <p class="text-xs text-slate-500">مدير النظام</p>
+        </div>
+      </div>
+    </aside>
+
+    <div id="sidebar-overlay" class="fixed inset-0 bg-slate-900/40 z-40 hidden lg:hidden"></div>
+
+    <div class="flex-1 h-full flex flex-col overflow-hidden">
+      <header class="h-20 bg-white border-b border-slate-200 flex items-center justify-between px-6 sm:px-8 shrink-0 gap-4">
+        <div class="flex items-center gap-4 flex-1">
+          <button id="open-sidebar-btn" class="lg:hidden p-2 text-slate-600 hover:bg-slate-100 rounded-xl focus:outline-none">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+          </button>
+          
+          <div class="relative w-full max-w-md">
+            <span class="absolute inset-y-0 right-0 flex items-center pr-3 pointer-events-none text-slate-400">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+            </span>
+            <input type="text" placeholder="البحث عن أي شيء" class="w-full pr-10 pl-4 py-2 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-600 focus:bg-white transition-all" />
+          </div>
+        </div>
+        
+        <div class="flex items-center gap-4">
+          <button class="p-2 text-slate-600 hover:bg-slate-100 rounded-xl relative">
+            <span class="absolute top-1.5 left-1.5 w-2 h-2 bg-red-500 rounded-full"></span>
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"></path></svg>
+          </button>
+        </div>
+      </header>
+
+      <main class="flex-1 overflow-y-auto p-6 sm:p-8 space-y-8">
+        <div> 
+          <h1 class="text-2xl font-bold text-slate-900">لوحة التحكم الرئيسية</h1>
+          <p class="text-sm text-slate-500">نظرة عامة على أداء متجرك وإدارة البيانات الحالية.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex items-center justify-between">
+            <div class="space-y-2">
+              <span class="text-sm text-slate-500 font-medium">إجمالي المبيعات</span>
+              <h3 class="text-3xl font-bold text-slate-900">$24,500</h3>
+              <span class="text-xs text-green-600 bg-green-50 px-2 py-0.5 rounded-full font-semibold">+14.2% هذا الشهر</span>
+            </div>
+            <div class="p-4 bg-blue-50 text-blue-600 rounded-xl">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+            </div>
+          </div>
+          
+          <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex items-center justify-between">
+            <div class="space-y-2">
+              <span class="text-sm text-slate-500 font-medium">الطلبات الجديدة</span>
+              <h3 class="text-3xl font-bold text-slate-900">+480</h3>
+              <span class="text-xs text-green-600 bg-green-50 px-2 py-0.5 rounded-full font-semibold">+8.1% اليوم</span>
+            </div>
+            <div class="p-4 bg-indigo-50 text-indigo-600 rounded-xl">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path></svg>
+            </div>
+          </div>
+          
+          <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex items-center justify-between">
+            <div class="space-y-2">
+              <span class="text-sm text-slate-500 font-medium">المستخدمين الجدد</span>
+              <h3 class="text-3xl font-bold text-slate-900">3,845</h3>
+              <span class="text-xs text-amber-600 bg-amber-50 px-2 py-0.5 rounded-full font-semibold">+4.3% هذا الأسبوع</span>
+            </div>
+            <div class="p-4 bg-amber-50 text-amber-600 rounded-xl">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-8">
+          <div class="border-b border-slate-100 pb-4 mb-6">
+            <h2 class="text-lg font-bold text-slate-900">إضافة منتج جديد للمتجر</h2>
+            <p class="text-xs text-slate-500">يرجى ملء الحقول التالية بعناية لإدراج منتج في السوق فوراً</p>
+          </div>
+          <form class="space-y-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div class="space-y-2">
+                <label class="text-sm font-semibold text-slate-700 block">اسم المنتج</label>
+                <input class="w-full border border-slate-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all" type="text" placeholder="مثال : ساعة ذكية برو">
+              </div>
+              <div class="space-y-2">
+                <label class="text-sm font-semibold text-slate-700 block">الفئة</label>
+                <select class="w-full border border-slate-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all bg-white">
+                  <option>إلكترونيات</option>
+                  <option>ملابس وأزياء</option>
+                  <option>مستلزمات منزلية</option>
+                </select>
+              </div>
+              <div class="space-y-2">
+                <label class="text-sm font-semibold text-slate-700 block">السعر (USD)</label>
+                <input class="w-full border border-slate-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all" type="number" placeholder="0.00">
+              </div>
+              <div class="space-y-2">
+                <label class="text-sm font-semibold text-slate-700 block">صورة المنتج</label>
+                <input type="file" class="w-full text-sm text-slate-500 file:ml-4 file:py-2.5 file:px-4 file:rounded-xl file:border-0 file:text-sm file:font-semibold file:bg-blue-50 file:text-blue-700 hover:file:bg-blue-100 border border-slate-200 rounded-xl p-1">
+              </div>
+            </div> 
+            
+            <div class="space-y-2">
+              <label class="text-sm font-semibold text-slate-700 block">وصف المنتج التفصيلي</label>
+              <textarea rows="4" placeholder="اكتب تفاصيل ومواصفات المنتج هنا..." class="w-full border border-slate-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all"></textarea>
+            </div>
+            <div class="flex items-center gap-3 justify-end pt-4 border-t border-slate-100">
+              <button type="button" class="px-5 py-2.5 bg-slate-100 hover:bg-slate-200 text-slate-600 rounded-xl text-sm font-medium transition-colors">إلغاء</button>
+              <button type="submit" class="px-5 py-2.5 bg-blue-600 hover:bg-blue-700 text-white rounded-xl text-sm font-medium shadow-md shadow-blue-600/10 transition-colors">حفظ وتدشين المنتج</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+    <div class="p-6 border-b border-slate-100 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+        <div>
+            <h2 class="text-lg font-bold text-slate-900">آخر المستخدمين المسجلين</h2>
+            <p class="text-xs text-slate-500">قائمة توضح حالة الحسابات وأحدث نشاطاتهم واحتياطاتهم</p>
+        </div>
+        <button class="bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold px-4 py-2.5 rounded-xl transition-colors">تصدير ك CSV</button>
+    </div>
+
+    <div class="overflow-x-auto"> 
+        <table class="w-full text-right text-sm text-slate-500">
+            <thead class="text-xs text-slate-700 bg-slate-50 uppercase border-b border-slate-200">
+                <tr>
+                    <th class="px-6 py-4 font-semibold">المستخدم</th>
+                    <th class="px-6 py-4 font-semibold">البريد الإلكتروني</th>
+                    <th class="px-6 py-4 font-semibold">تاريخ التسجيل</th>
+                    <th class="px-6 py-4 font-semibold">الحالة</th>
+                    <th class="px-6 py-4 font-semibold text-center">العمليات</th>
+                </tr>
+            </thead>
+            
+            <tbody class="divide-y divide-slate-100">
+                <tr class="hover:bg-slate-50/80 transition-colors">
+                    <td class="px-6 py-4 flex items-center gap-3 font-medium text-slate-900">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=80" alt="أحمد" class="w-9 h-9 rounded-full object-cover">
+                        <span>أحمد محمود</span>
+                    </td>
+                    <td class="px-6 py-4">ahmed@gmail.com</td>
+                    <td class="px-6 py-4">15 يونيو 2026</td>
+                    <td class="px-6 py-4">
+                        <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-green-100 text-green-800">نشط الآن</span>
+                    </td>
+                    <td class="px-6 py-4 text-center space-x-2 space-x-reverse">
+                        <button class="text-blue-600 hover:text-blue-800 font-medium text-xs">تعديل</button>
+                        <button class="text-red-600 hover:text-red-800 font-medium text-xs">حذف</button>
+                    </td>
+                </tr>
+
+                <tr class="hover:bg-slate-50/80 transition-colors">
+                    <td class="px-6 py-4 flex items-center gap-3 font-medium text-slate-900">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&q=80" alt="ليلى" class="w-9 h-9 rounded-full object-cover">
+                        <span>ليلى عمر</span>
+                    </td>
+                    <td class="px-6 py-4">layla@example.com</td>
+                    <td class="px-6 py-4">12 يونيو 2026</td>
+                    <td class="px-6 py-4">
+                        <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-slate-100 text-slate-800">غير نشط</span>
+                    </td>
+                    <td class="px-6 py-4 text-center space-x-2 space-x-reverse">
+                        <button class="text-blue-600 hover:text-blue-800 font-medium text-xs">تعديل</button>
+                        <button class="text-red-600 hover:text-red-800 font-medium text-xs">حذف</button>
+                    </td>
+                </tr>
+            </tbody>
+        </table> </div>
+</div>
+      </main>
+    </div>
+
+    <script>
+      const sidebar = document.getElementById('sidebar');
+      const openSidebarBtn = document.getElementById('open-sidebar-btn');
+      const closeSidebarBtn = document.getElementById('close-sidebar-btn');
+      const sidebarOverlay = document.getElementById('sidebar-overlay');
+
+      function openSidebar(){
+          sidebar.classList.remove('translate-x-full'); 
+          sidebarOverlay.classList.remove('hidden'); 
+      } 
+      
+      function closeSidebar(){
+          sidebar.classList.add('translate-x-full'); 
+          sidebarOverlay.classList.add('hidden'); 
+      }
+
+      openSidebarBtn.addEventListener('click', openSidebar);
+      closeSidebarBtn.addEventListener('click', closeSidebar);
+      sidebarOverlay.addEventListener('click', closeSidebar); 
+    </script>
+  </body>
+</html>
